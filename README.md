@@ -18,8 +18,9 @@
 | [`lyric-writing/`](lyric-writing/) | 押韵与韵脚、倒字与咬字、意象与修辞、结构与叙事、语体与国风 |
 | [`composition-arrangement/`](composition-arrangement/) | 乐理与和弦进行、律动与鼓组、配器与音色、段落结构、电子编曲 |
 | [`synthv-tuning/`](synthv-tuning/) | Pit 音高线、语气与强弱、咬字与音素、拆轨与拆音、声库与参数、风格化调声 |
+| [`synthv-agent/`](synthv-agent/) | 驱动 synthv-agent-bridge（本地 MCP/stdio 桥）安全操作 SynthV Studio 2 的运行手册：六工具工作流、Context/Guard、唱法 onboarding、安全写入不变量、乐谱导入、Demo 协议 |
 
-每个目录：`SKILL.md` 主文件，`references/` 分主题详解，`examples/` 完整实例。
+每个目录：`SKILL.md` 主文件，`references/` 分主题详解，`examples/` 完整实例。`synthv-tuning` 管「怎么调才好听」，`synthv-agent` 管「怎么把决定好的改动安全写进 SynthV」。
 
 ## 两个输入
 
