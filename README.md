@@ -19,10 +19,6 @@
 | [`composition-arrangement/`](composition-arrangement/) | 乐理与和弦进行、律动与鼓组、配器与音色、段落结构、电子编曲 |
 | [`synthv-tuning/`](synthv-tuning/) | Pit 音高线、语气与强弱、咬字与音素、拆轨与拆音、声库与参数、风格化调声 |
 | [`synthv-agent/`](synthv-agent/) | 驱动 synthv-agent-bridge（本地 MCP/stdio 桥）安全操作 SynthV Studio 2 的运行手册：六工具工作流、Context/Guard、唱法 onboarding、安全写入不变量、乐谱导入、Demo 协议 |
-| [`sv-copilot/`](sv-copilot/) | SV Studio 1 上通过 DLL pipe + Harmony Bridge 双通道驱动的运行手册（smart export、Harmony 读写、CMD Lua 通道、音频处理、项目生成等 11 个工具） |
-| [`harmony-bridge/`](harmony-bridge/) | SV Studio 1 上纯文件桥（Harmony Bridge）协议参考：session 发现、项目状态读写、CMD Lua 通道、常见任务示例 |
-
-`sv-copilot` 与 `harmony-bridge` 面向 SV Studio 1，来自迁移前的原型仓库，未按其余四个 skill 的规范重新精炼。
 
 每个目录：`SKILL.md` 主文件，`references/` 分主题详解，`examples/` 完整实例。`synthv-tuning` 管「怎么调才好听」，`synthv-agent` 管「怎么把决定好的改动安全写进 SynthV」。
 
