@@ -2,6 +2,15 @@
 
 作词、作曲编曲、Synthesizer V 调校。
 
+> [!IMPORTANT]
+> **🎉 v2.0 重大更新公告：新增 Gemini 等原生音频模态支持（Audio-Capable Hosts）**
+>
+> 本版本正式引入面向 **Gemini** 等原生音频理解模型的听觉闭环能力：新增 [`synthv-audio-critique/`](synthv-audio-critique/) 技能，支持直接听审 SynthV 干声/伴奏、参考人声短窗扒腔、音频辅助 LRC/多轨逐字对齐及 A/B 响度校准复听；同时将 [`synthv-agent/`](synthv-agent/) 全面对齐至 SynthV 2.3.0 与 Bridge v0.3.2+。
+>
+> **🎉 v2.0 Major Release Announcement: Native Audio-Modality Support for Gemini & Audio-Capable Hosts**
+>
+> This release introduces closed-loop audio perception workflows tailored for **Gemini** and other audio-capable Agent hosts: adding [`synthv-audio-critique/`](synthv-audio-critique/) (direct dry/mix vocal critique, phrase-window reference breakdown, audio-assisted LRC/multi-track lyric alignment, and loudness-calibrated A/B re-listening) and aligning [`synthv-agent/`](synthv-agent/) with SynthV 2.3.0 and Bridge v0.3.2+.
+
 > 本 SKILL 采用 Apache-2.0 + Commons Clause + 附加条款，**非开源**（source-available）。
 >
 > - **可以**：个人使用、公司内部使用、用于付费工作、自由修改、fork、分享
