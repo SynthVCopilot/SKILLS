@@ -171,3 +171,7 @@ metadata:
 - `references/拆轨与拆音.md` —— 拆音案例全表、拆轨五种方式的完整操作步骤、能拆与不能拆的判据
 - `references/声库与参数.md` —— 声库特性对照、采样音阶、AI 声库特性、音区偏移与参数叠加、EQ 捏音色
 - `references/风格化调声.md` —— 流行（含 R&B、说唱）、民族（戏腔、藏腔、长调、岛呗）、古典（美声、新民族）的分风格手法
+
+## 9. 音频能力宿主可选入口
+
+如果当前 Agent 宿主支持直接理解本地音频文件或 MCP `audio` 内容块，开工前和复查时可结合 [`synthv-audio-critique`](../synthv-audio-critique/SKILL.md)：用 8–20 秒短窗直接听取原唱参考、导出干声或 Toneshuttle 进程回环捕获片段，先完成听感定性与 A/B 响度校准，再回到本手册的参数手法与 `synthv-agent` 安全落地（仍不替代用户最终听感拍板）。
